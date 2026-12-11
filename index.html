@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Primary SEO -->
+  <title>ZISTWAR SIGN — Independent Content in Sign Language</title>
+  <meta name="description" content="Explore ZISTWAR SIGN: independent content across History, People, Arts and Sciences, presented in sign language. Open to all, free to access.">
+  <meta name="keywords" content="ZISTWAR SIGN, sign language, independent content, history, people, arts, sciences, visual storytelling">
+  <meta name="author" content="ZISTWAR">
+  <meta name="publisher" content="ZISTWAR">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="googlebot" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="color-scheme" content="light">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://sign.zistwar.com/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ZISTWAR SIGN">
+  <meta property="og:title" content="ZISTWAR SIGN — Independent Content in Sign Language">
+  <meta property="og:description" content="History, People, Arts and Sciences, presented in sign language. Independent, open to all and free to access.">
+  <meta property="og:url" content="https://sign.zistwar.com/">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ZISTWAR SIGN — Independent Content in Sign Language">
+  <meta name="twitter:description" content="History, People, Arts and Sciences, presented in sign language. Independent, open to all and free to access.">
+
+  <!-- Performance -->
+  <meta name="format-detection" content="telephone=no">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- SVG Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='white'/%3E%3Ctext x='50' y='65' font-size='57' font-weight='bold' text-anchor='middle' fill='%23202A32'%3EZ%3C/text%3E%3C/svg%3E">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "ZISTWAR SIGN",
+    "alternateName": "ZISTWAR Sign",
+    "url": "https://sign.zistwar.com/",
+    "description": "Independent content across History, People, Arts and Sciences, presented in sign language. Open to all and free to access.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "ZISTWAR",
+      "url": "https://zistwar.com/"
+    },
+    "inLanguage": "en"
+  }
+  </script>
+
+  <style>
+    /* --------------------------------
+       FOUNDATION
+    -------------------------------- */
+
+    :root {
+      --white: #FFFFFF;
+      --charcoal: #202A32;
+      --slate: #4B5963;
+      --card: #F1F3F4;
+      --card-border: #D4DADF;
+      --accent: #486A83;
+
+      --page-width: 1180px;
+      --grid-width: 880px;
+      --page-padding: 48px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--white);
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--white);
+      color: var(--charcoal);
+      font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    /* --------------------------------
+       PAGE STRUCTURE
+    -------------------------------- */
+
+    .site {
+      width: 100%;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: var(--white);
+    }
+
+    .container {
+      width: min(100% - 2 * var(--page-padding), var(--page-width));
+      margin-inline: auto;
+    }
+
+    /* --------------------------------
+       HEADER
+    -------------------------------- */
+
+    .header {
+      width: 100%;
+      background: var(--white);
+    }
+
+    .header-inner {
+      min-height: 112px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 3px;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      margin: 0;
+      font-size: 34px;
+      line-height: 1;
+      font-weight: 800;
+      letter-spacing: -1.8px;
+      color: var(--charcoal);
+    }
+
+    .brand-subtitle {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 5px;
+      color: var(--accent);
+    }
+
+    .navigation {
+      display: flex;
+      align-items: center;
+      gap: 31px;
+    }
+
+    .navigation a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--charcoal);
+      transition: color .2s ease;
+    }
+
+    .navigation a:hover {
+      color: var(--accent);
+    }
+
+    .shop-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 34px;
+    }
+
+    .shop-link svg {
+      width: 23px;
+      height: 23px;
+      stroke: var(--charcoal);
+      fill: none;
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: stroke .2s ease;
+    }
+
+    .shop-link:hover svg {
+      stroke: var(--accent);
+    }
+
+    /* --------------------------------
+       INTRODUCTION
+    -------------------------------- */
+
+    .introduction {
+      padding-top: 76px;
+      padding-bottom: 76px;
+    }
+
+    .introduction h1 {
+      max-width: 760px;
+      margin: 0;
+      color: var(--charcoal);
+      font-size: clamp(24px, 3vw, 34px);
+      line-height: 1.25;
+      letter-spacing: -1.6px;
+      font-weight: 500;
+    }
+
+    /* --------------------------------
+       CATEGORY GRID
+    -------------------------------- */
+
+    .categories {
+      width: min(100%, var(--grid-width));
+      margin: 0 auto;
+      padding-bottom: 100px;
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .category-card {
+      min-height: 205px;
+      padding: 25px 25px 20px;
+
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+
+      color: var(--charcoal);
+
+      transition:
+        background .2s ease,
+        border-color .2s ease,
+        transform .2s ease;
+    }
+
+    .category-card:hover {
+      background: #E9EEF1;
+      border-color: #AABAC5;
+      transform: translateY(-3px);
+    }
+
+    .category-icon {
+      width: 32px;
+      height: 32px;
+      margin-bottom: 24px;
+      color: var(--charcoal);
+    }
+
+    .category-icon svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .category-content {
+      flex: 1;
+    }
+
+    .category-card h2 {
+      margin: 0 0 8px;
+      font-size: 21px;
+      line-height: 1.2;
+      font-weight: 500;
+      letter-spacing: -.4px;
+    }
+
+    .category-card p {
+      margin: 0;
+      color: var(--slate);
+      font-size: 13px;
+      line-height: 1.55;
+      font-weight: 400;
+    }
+
+    .category-arrow {
+      align-self: flex-end;
+      margin-top: 17px;
+      color: var(--accent);
+      font-size: 21px;
+      line-height: 1;
+      transition: transform .2s ease;
+    }
+
+    .category-card:hover .category-arrow {
+      transform: translate(3px, -3px);
+    }
+
+    /* --------------------------------
+       FOOTER
+    -------------------------------- */
+
+    .footer {
+      margin-top: auto;
+      background: var(--white);
+    }
+
+    .footer-inner {
+      min-height: 112px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .footer-brand strong {
+      font-size: 25px;
+      line-height: 1;
+      font-weight: 800;
+      letter-spacing: -1px;
+      color: var(--charcoal);
+    }
+
+    .footer-brand span {
+      font-size: 9px;
+      letter-spacing: 4px;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .copyright {
+      margin: 0;
+      color: var(--slate);
+      font-size: 12px;
+      line-height: 1.5;
+      font-weight: 400;
+    }
+
+    /* --------------------------------
+       ACCESSIBILITY
+    -------------------------------- */
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 5px;
+      border-radius: 3px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+
+    /* --------------------------------
+       RESPONSIVE DESIGN
+    -------------------------------- */
+
+    @media (max-width: 700px) {
+
+      :root {
+        --page-padding: 25px;
+      }
+
+      .header-inner {
+        min-height: 92px;
+      }
+
+      .brand-name {
+        font-size: 29px;
+      }
+
+      .navigation {
+        gap: 19px;
+      }
+
+      .navigation a {
+        font-size: 13px;
+      }
+
+      .introduction {
+        padding-top: 55px;
+        padding-bottom: 55px;
+      }
+
+      .introduction h1 {
+        font-size: 32px;
+        letter-spacing: -1px;
+      }
+
+      .categories {
+        padding-bottom: 65px;
+      }
+
+      .category-grid {
+        gap: 15px;
+      }
+
+      .category-card {
+        min-height: 190px;
+        padding: 19px 16px 16px;
+      }
+
+      .category-card h2 {
+        font-size: 19px;
+      }
+
+      .category-card p {
+        font-size: 12px;
+      }
+
+      .category-icon {
+        margin-bottom: 20px;
+      }
+
+      .footer-inner {
+        min-height: 95px;
+      }
+    }
+
+    @media (max-width: 420px) {
+
+      :root {
+        --page-padding: 19px;
+      }
+
+      .navigation {
+        gap: 13px;
+      }
+
+      .navigation a {
+        font-size: 12px;
+      }
+
+      .brand-name {
+        font-size: 25px;
+      }
+
+      .brand-subtitle {
+        font-size: 8px;
+        letter-spacing: 4px;
+      }
+
+      .introduction h1 {
+        font-size: 28px;
+      }
+
+      .category-grid {
+        gap: 12px;
+      }
+
+      .category-card {
+        min-height: 180px;
+        padding: 16px 13px;
+      }
+
+      .category-card h2 {
+        font-size: 17px;
+      }
+
+      .category-card p {
+        font-size: 11px;
+      }
+
+      .footer-inner {
+        align-items: flex-start;
+        justify-content: center;
+        flex-direction: column;
+        padding-top: 24px;
+        padding-bottom: 24px;
+        gap: 17px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="site">
+
+  <!-- HEADER -->
+
+  <header class="header">
+    <div class="container header-inner">
+
+      <a
+        class="brand"
+        href="https://sign.zistwar.com/"
+        aria-label="ZISTWAR SIGN home"
+      >
+        <span class="brand-name">ZISTWAR</span>
+        <span class="brand-subtitle">SIGN</span>
+      </a>
+
+      <nav class="navigation" aria-label="Main navigation">
+
+        <a href="https://zistwar.com/">
+          Home
+        </a>
+
+        <a href="https://zistwar.com/about">
+          About
+        </a>
+
+        <a
+          class="shop-link"
+          href="https://shop.zistwar.com/"
+          aria-label="Visit ZISTWAR Shop"
+          title="Shop"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 8h14l1 13H4L5 8Z"/>
+            <path d="M9 9V6a3 3 0 0 1 6 0v3"/>
+          </svg>
+        </a>
+
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- MAIN CONTENT -->
+
+  <main class="container">
+
+    <!-- INTRODUCTION -->
+
+    <section class="introduction">
+
+      <h1>
+        Independent content. Open to all, free to access.
+      </h1>
+
+    </section>
+
+
+    <!-- SIGN CATEGORIES -->
+
+    <section
+      class="categories"
+      aria-label="Explore categories"
+    >
+
+      <div class="category-grid">
+
+        <!-- HISTORY -->
+
+        <a
+          class="category-card"
+          href="https://sign.zistwar.com/history"
+          aria-label="Explore History"
+        >
+
+          <div class="category-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32">
+              <path d="M4 27h24"/>
+              <path d="M7 24V13h18v11"/>
+              <path d="M5 13 16 5l11 8H5Z"/>
+              <path d="M11 15v7"/>
+              <path d="M16 15v7"/>
+              <path d="M21 15v7"/>
+            </svg>
+          </div>
+
+          <div class="category-content">
+            <h2>History</h2>
+            <p>Civilisations, heritage, memory.</p>
+          </div>
+
+          <span class="category-arrow" aria-hidden="true">
+            ↗
+          </span>
+
+        </a>
+
+
+        <!-- PEOPLE -->
+
+        <a
+          class="category-card"
+          href="https://sign.zistwar.com/people"
+          aria-label="Explore People"
+        >
+
+          <div class="category-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32">
+              <circle cx="12" cy="10" r="4"/>
+              <path d="M4 25c0-5 3-8 8-8s8 3 8 8"/>
+              <path d="M21 7a4 4 0 0 1 0 7"/>
+              <path d="M23 18c3 1 5 3 5 7"/>
+            </svg>
+          </div>
+
+          <div class="category-content">
+            <h2>People</h2>
+            <p>Interviews, experiences, conversations.</p>
+          </div>
+
+          <span class="category-arrow" aria-hidden="true">
+            ↗
+          </span>
+
+        </a>
+
+
+        <!-- ARTS -->
+
+        <a
+          class="category-card"
+          href="https://sign.zistwar.com/arts"
+          aria-label="Explore Arts"
+        >
+
+          <div class="category-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32">
+              <path d="M16 4a12 12 0 1 0 0 24h2a3 3 0 0 0 0-6h-1a2 2 0 0 1 0-4h3a8 8 0 0 0-4-14Z"/>
+              <circle cx="10" cy="12" r="1"/>
+              <circle cx="16" cy="9" r="1"/>
+              <circle cx="22" cy="13" r="1"/>
+            </svg>
+          </div>
+
+          <div class="category-content">
+            <h2>Arts</h2>
+            <p>Human creativity and expression.</p>
+          </div>
+
+          <span class="category-arrow" aria-hidden="true">
+            ↗
+          </span>
+
+        </a>
+
+
+        <!-- SCIENCES -->
+
+        <a
+          class="category-card"
+          href="https://sign.zistwar.com/sciences"
+          aria-label="Explore Sciences"
+        >
+
+          <div class="category-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32">
+              <ellipse cx="16" cy="16" rx="13" ry="5"
+                transform="rotate(45 16 16)"/>
+              <ellipse cx="16" cy="16" rx="13" ry="5"
+                transform="rotate(-45 16 16)"/>
+              <circle cx="16" cy="16" r="2"/>
+            </svg>
+          </div>
+
+          <div class="category-content">
+            <h2>Sciences</h2>
+            <p>Research, discoveries, knowledge.</p>
+          </div>
+
+          <span class="category-arrow" aria-hidden="true">
+            ↗
+          </span>
+
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+
+    <div class="container footer-inner">
+
+      <a
+        class="footer-brand"
+        href="https://sign.zistwar.com/"
+        aria-label="ZISTWAR SIGN home"
+      >
+        <strong>ZISTWAR</strong>
+        <span>SIGN</span>
+      </a>
+
+      <p class="copyright">
+        © 2026 ZISTWAR. All rights reserved.
+      </p>
+
+    </div>
+
+  </footer>
+
+</div>
+
+</body>
+</html>
